@@ -106,8 +106,6 @@ scenarios:
                   Connection: keep-alive
                   Priority: u=0, i
                   Upgrade-Insecure-Requests: '1'
-                think_time:
-                  duration: 1s
             - request:
                 request_id: 3
                 name: '[3] GET /demo/'
