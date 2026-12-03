@@ -1,0 +1,10 @@
+version: 1
+id: >-
+  tp-git-tp-a4748e8f-8bee-4abe-9881-ece0204b4ad3-c364935f23c50f2380bf52161fff2b87
+name: PlanDistribuido
+description: aaaaaaaaaaaa
+directories:
+  scripts: Scripts
+  data: Data
+  utilities: Utilities
+  reports: Reports
