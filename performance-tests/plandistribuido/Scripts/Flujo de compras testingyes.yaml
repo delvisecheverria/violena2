@@ -101,6 +101,8 @@ scenarios:
                   size_bytes: 275
                   time_ms: 138
                 enabled: true
+                think_time:
+                  duration: 1s
                 headers:
                   Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
                   Connection: keep-alive
