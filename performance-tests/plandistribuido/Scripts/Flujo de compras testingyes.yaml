@@ -70,38 +70,6 @@ scenarios:
                   Pragma: no-cache
                   Priority: u=4
             - request:
-                request_id: 1
-                name: '[1] GET / (Copia) Violena '
-                method: GET
-                url: /
-                recorded_at: '2026-09-10T00:39:33.3526029Z'
-                response:
-                  status: 200
-                  headers:
-                    Connection: Upgrade, Keep-Alive
-                    Content-Encoding: gzip
-                    Content-Length: '77'
-                    Content-Type: text/html; charset=UTF-8
-                    Date: Thu, 10 Sep 2026 00:39:36 GMT
-                    Keep-Alive: timeout=5
-                    Server: Apache
-                    Upgrade: h2,h2c
-                    Vary: Accept-Encoding
-                    X-Powered-By: PHP/7.3.33
-                  body: <br><small><font color="#ff0000">[PHOENIX FATAL]</font></small><br>
-                  time_ms: 302
-                response_preview:
-                  status: 200
-                  size_bytes: 77
-                  time_ms: 302
-                enabled: true
-                headers:
-                  Accept: '*/*'
-                  Cache-Control: no-cache
-                  Connection: keep-alive
-                  Pragma: no-cache
-                  Priority: u=4
-            - request:
                 request_id: 2
                 name: '[2] GET /demo'
                 method: GET
