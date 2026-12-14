@@ -19,18 +19,18 @@ http_defaults:
 scenarios:
   - name: Recorded Scenario
     load:
-      type: ramp
+      type: constant
       duration: 2m
+      ramp_up: 15s
+      users: '10'
       iterations: '1'
-      start_users: ''
-      end_users: '20'
     x-studio-load-profiles:
-      constant:
-        type: constant
+      linear:
+        type: ramp
         duration: 2m
-        ramp_up: 15s
-        users: '10'
         iterations: '1'
+        start_users: ''
+        end_users: '20'
     cookies:
       mode: auto
     steps:
