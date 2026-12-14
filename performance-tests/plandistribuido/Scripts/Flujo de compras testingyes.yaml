@@ -22,7 +22,7 @@ scenarios:
       type: constant
       duration: 2m
       ramp_up: 15s
-      users: '10'
+      users: '100'
       iterations: '1'
     x-studio-load-profiles:
       linear:
